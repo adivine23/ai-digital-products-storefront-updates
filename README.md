@@ -1,6 +1,6 @@
-# SIA-54 AI Digital Products Storefront — Product Updates
+# AI Digital Products Storefront — Product Updates
 
-Public update history for the SIA-54 digital products:
+Public update history for the digital products:
 
 - **The Policies — Laws and Policies for Your AI Agent Workforce**
 - **Agent Prompt and Brief Pack**
